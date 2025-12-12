@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "ChatGPT Starred Chats",
+    "description": "Adds a star toggle for chats in the ChatGPT sidebar.",
+    "version": "1.0",
+    "permissions": [
+        "storage"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://chat.openai.com/*",
+                "https://chatgpt.com/*",
+                "https://www.chatgpt.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "style.css"
+            ]
+        }
+    ]
+}

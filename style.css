@@ -1,0 +1,28 @@
+.chat-star {
+    font-size: 18px;
+    cursor: pointer;
+    margin-right: 8px;
+    margin-left: -4px;
+    /* Slight pull to align nicely */
+    position: relative;
+    z-index: 100;
+    color: #9aa0a6;
+    /* Neutral gray by default */
+    opacity: 0.8;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.chat-star:hover {
+    color: #ffcd1f;
+    /* Preview gold on hover */
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.chat-star.starred {
+    color: #ffcd1f;
+    /* Gold for starred items */
+    opacity: 1;
+}
