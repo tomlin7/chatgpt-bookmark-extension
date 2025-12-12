@@ -2,6 +2,10 @@
 
 A simple browser extension that allows you to bookmark your favorite ChatGPT conversations directly from the sidebar. Stars persist across reloads, making it easy to keep track of important chats.
 
+
+https://github.com/user-attachments/assets/9478619c-9e9e-492c-ac39-b8e5a4a4112a
+
+
 ## Installation
 
 1.  Download or clone this repository to your local machine.
